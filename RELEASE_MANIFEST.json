@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "li_squeezeseg_model.pth",
+      "run": "li_squeezeseg",
+      "sha256": "b227927102a3757aed9f1f37e3ac3568d3dc2668a034ec168204dd08c7215df1",
+      "mb": 2.5
+    }
+  ]
+}
