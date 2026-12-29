@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| SqueezeSeg | `perception.segmentation` | supervised | from_scratch, S budget | pass | 0.460 | 1 / 1 |
+| SqueezeSeg | `perception.segmentation` | supervised | from_scratch, S budget | pass | 0.460 | 2 / 2 |
 
 ## Method
 
@@ -29,6 +29,9 @@ Value: mean IoU of car, pedestrian, cyclist.
 | seed | run | value | reference | minimum | loss first 10 % -> last 10 % | S verdict |
 |---|---|---|---|---|---|---|
 | 777 | `li_squeezeseg` | 0.460 | 0.015 | 0.065 | 0.287 -> 0.089 | pass |
+| 778 | `li_squeezeseg_s778` | 0.472 | 0.015 | 0.065 | 0.284 -> 0.087 | pass |
+
+All 2 finished seeds: mean 0.466, range 0.460 - 0.472 (failed runs included).
 
 ![training loss](curve.png)
 
